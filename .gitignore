@@ -1,7 +1,12 @@
-.test_pvp_data/
-__pycache__/
-*.pyc
-prompt_versions/
-prompt_runs/
 *.egg-info/
+*.pyc
 .build/
+.env
+.env.*
+.test_pvp_data/
+.venv/
+__pycache__/
+dist/*.tmp
+node_modules/
+prompt_runs/
+prompt_versions/
