@@ -1,0 +1,6 @@
+Problem: Dylan Asdale writes AI beginner manuals and edits prompts for local-LLM outputs, but has no way to save prompt versions or compare results side by side; he retypes prompt variants into Ollama across many browser tabs and can't tell which wording produced the better answer.
+Who: Dylan Asdale, registered nurse turned AI author and founder of Asdale Dynamics, LLC, plus beginner AI readers of his book "The Massive AI Manual" and hub site dylanasdale.github.io.
+Today: He copies prompt variants into Ollama chat by hand, opens many browser tabs, relies on memory to compare outputs, and loses earlier versions when he overwrites a prompt.
+Alternatives: (1) PromptLayer / LangSmith — prompt versioning and comparison platforms built for teams with API keys, cloud accounts, and paid tiers, overkill and not local-first for a solo author; (2) "Prompt Engineering Guide" (promptingguide.ai) — a reference guide teaching prompt techniques, but it offers no tooling to save versions or run comparisons against a local endpoint.
+Why this wins: A tiny local-first Python CLI that saves prompt versions as files, runs them against a configurable OpenAI-compatible endpoint (default Ollama), prints outputs side by side, and needs no API keys or accounts — exactly the plain, step-by-step, local-first tool his audience can use offline.
+VERDICT: BUILD
